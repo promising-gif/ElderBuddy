@@ -197,3 +197,22 @@ skipped: 0
 - 没有系统级定时推送、语音识别或方言识别。
 - 自动化测试不调用真实模型，避免把真实 API Key 和网络依赖写入测试；本机已额外做过一次真实 DeepSeek 连接测试和一次真实授权对话验证，详见测试报告。
 - 模型只负责理解、规划和自然回复；提醒写入必须经过本地校验和用户确认。
+
+## 八、组员2 后端接入（新增，feature-backend）
+
+- 新增 `backend/`：FastAPI + SQLite 服务，提供 `/health`、`/api/v1/chat`、提醒确认事务写库、只读查询、统一错误格式与 `request_id` 日志。
+- 新增 `docs/DB_DESIGN.md`、`docs/API.md`、`planning/`：数据库设计、API 文档、分工与规划文档。
+- 启动：
+  ```bash
+  cd backend
+  python -m pip install -r requirements.txt
+  python -m uvicorn elderbuddy_backend.main:app --reload --port 8765
+  ```
+- 验证：
+  ```bash
+  cd backend
+  PYTHONPATH=. python -m pytest tests -q
+  ```
+  结果：3 passed；真实 HTTP 确认提醒后数据库新增 1 条、重复确认不新增。
+- `backend/elderbuddy_backend/agent_client.py` 是本地 mock Agent；组员1 的 `agent_service.chat()` 就绪后替换即可，接口字段不变。
+- 文件所有权：`backend/elderbuddy_backend/routers/readonly.py`、`memories.py` 为联调骨架，最终由组员4 接管。

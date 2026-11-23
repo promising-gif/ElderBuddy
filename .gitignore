@@ -11,3 +11,5 @@ __pycache__/
 .deps_streamlit_wheels/
 .pip_noproxy/
 _tmp/
+**/logs/
+*.log
