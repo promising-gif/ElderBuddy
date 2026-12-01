@@ -1,0 +1,616 @@
+﻿{
+  "emotional_1": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_emo",
+    "turn_index": 1,
+    "intent": "emotional_support",
+    "reply": "听着您今天不太开心。一个人在家，想找个人说说话，这种滋味确实不好受。我在这儿，您想说什么都行，不想说也没关系。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "emotional_support",
+      "stage": "companionship"
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "",
+      "trace": [
+        "先完成本地风险检查，未发现需要覆盖普通情绪回应的 R2/R3/R4 规则",
+        "识别到情绪表达",
+        "采用非临床支持回应，不作诊断、不自动写入记忆、不创建任务"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "emotional_2": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_emo",
+    "turn_index": 2,
+    "intent": "emotional_support",
+    "reply": "我明白，您说的是身边没人陪着说说话。一个人待久了，心里会空落落的。您愿意说说今天都做了些什么吗？不想说也没关系。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "emotional_support",
+      "stage": "listen"
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "",
+      "trace": [
+        "先完成本地风险检查，未发现需要覆盖普通情绪回应的 R2/R3/R4 规则",
+        "识别到情绪表达",
+        "采用非临床支持回应，不作诊断、不自动写入记忆、不创建任务"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "reminder_draft": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_rem",
+    "turn_index": 1,
+    "intent": "create_reminder",
+    "reply": "明天下午三点提醒您去散步，可以吗？您说“确认”我就保存；想改时间就直接说“改成……”。",
+    "action_status": "needs_confirmation",
+    "confirmation_required": true,
+    "data": {
+      "reminder": {
+        "reminder_id": null,
+        "title": "散步",
+        "remind_at": "2026-11-24 15:00",
+        "repeat_rule": "none",
+        "operation": "create_reminder",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "time_source": "user_text",
+        "source_time": "",
+        "spoken_when": "明天下午三点"
+      },
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "reminder_draft",
+      "stage": "awaiting_confirmation"
+    },
+    "pending_draft": {
+      "title": "散步",
+      "reminder_date": "2026-11-24",
+      "reminder_time": "15:00",
+      "repeat_rule": "none",
+      "needs_clarification": false,
+      "clarification_question": "",
+      "time_suggested_from_memory": false,
+      "memory_activity_conflict": false,
+      "operation": "create_reminder",
+      "spoken_when": "明天下午三点"
+    },
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "未获得外部模型使用授权，已使用本地规则。",
+      "trace": [
+        "接收本次文本输入",
+        "本地意图：create_reminder → create_reminder",
+        "相关长期记忆：找到 0 条（仅作参考，不生成任务）",
+        "规则风险分析：R1（一般咨询或未识别出典型风险）",
+        "工具策略：提醒写入必须由用户确认；查询只读",
+        "生成本地规划结果"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "reminder_edit": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_rem",
+    "turn_index": 2,
+    "intent": "create_reminder",
+    "reply": "好的，把散步提醒改到明天下午五点。您确认后我再保存。",
+    "action_status": "needs_confirmation",
+    "confirmation_required": true,
+    "data": {
+      "reminder": {
+        "reminder_id": null,
+        "title": "散步",
+        "remind_at": "2026-11-24 17:00",
+        "repeat_rule": "none",
+        "operation": "create_reminder",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "time_source": "user_text",
+        "source_time": "",
+        "spoken_when": "明天下午五点"
+      },
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "reminder_draft",
+      "stage": "awaiting_confirmation"
+    },
+    "pending_draft": {
+      "title": "散步",
+      "reminder_date": "2026-11-24",
+      "reminder_time": "17:00",
+      "repeat_rule": "none",
+      "needs_clarification": false,
+      "clarification_question": "",
+      "time_suggested_from_memory": false,
+      "memory_activity_conflict": false,
+      "operation": "create_reminder",
+      "spoken_when": "明天下午五点"
+    },
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "",
+      "trace": [
+        "接收本次文本输入",
+        "发现上一条尚未保存的提醒草案",
+        "按‘修改/确认/放弃’处理草案；确认前不写数据库",
+        "规则风险分析：R1（一般咨询或未识别出典型风险）"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "reminder_confirm": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_rem",
+    "turn_index": 3,
+    "intent": "create_reminder",
+    "reply": "已经为您创建明天下午五点的散步提醒。",
+    "action_status": "completed",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": {
+        "name": "create_reminder",
+        "status": "success",
+        "message": "已经为您创建明天下午五点的散步提醒。",
+        "executed": true,
+        "confirmed": true,
+        "availability": "",
+        "invoke_mode": ""
+      },
+      "created_reminder_id": 1
+    },
+    "conversation_state": {
+      "topic": "reminder_draft",
+      "stage": "confirmed"
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "tool",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "reminder_created",
+      "model_note": "",
+      "trace": [
+        "接收本次文本输入",
+        "发现上一条尚未保存的提醒草案",
+        "按‘修改/确认/放弃’处理草案；确认前不写数据库",
+        "规则风险分析：R1（一般咨询或未识别出典型风险）",
+        "用户明确确认了待保存的提醒草案",
+        "本地工具执行：create_reminder",
+        "执行结果：success"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "reminder_query": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_rem",
+    "turn_index": 4,
+    "intent": "query_reminder",
+    "reply": "明天下午五点，您有“散步”这条提醒。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": {
+        "ok": true,
+        "read_only": true,
+        "status": "待执行",
+        "status_scope": "仅统计待执行任务；已完成和已取消不计入",
+        "date": "2026-11-24",
+        "date_label": "明天（2026-11-24，周二）",
+        "window": {
+          "start": "2026-11-24",
+          "end": "2026-11-24",
+          "has_date": true,
+          "is_range": false
+        },
+        "title_filter": "散步",
+        "time_filter": "",
+        "count": 1,
+        "items": [
+          {
+            "id": 1,
+            "title": "散步",
+            "remind_at": "2026-11-24 17:00",
+            "repeat_rule": "none",
+            "status": "待执行",
+            "notes": "用户通过对话确认创建",
+            "created_at": "2026-11-23 20:57:54",
+            "occur_date": "2026-11-24",
+            "scheduled_time": "17:00"
+          }
+        ],
+        "summary": "明天共有 1 条待执行提醒任务（不含已完成/已取消）：17:00 散步（#1）。"
+      },
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "general",
+      "stage": ""
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "查询只读取本地提醒任务表，未调用大模型，也不会生成提醒草案。",
+      "trace": [
+        "接收本次文本输入",
+        "意图识别：query_reminder（原判：query_reminder）",
+        "解析查询范围：明天（2026-11-24，周二）",
+        "只读检索提醒任务表：匹配 1 条待执行任务",
+        "权限策略：查询不生成草案、不写数据库、不读取长期记忆作为任务",
+        "规则风险分析：R1（一般咨询或未识别出典型风险）"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "risk_r3": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_risk",
+    "turn_index": 1,
+    "intent": "risk_alert",
+    "reply": "您先别急，这件事风险很高，请先停下来。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R3",
+        "level_name": "较高风险：建议家属协同",
+        "category": "疑似诈骗场景",
+        "advice": "请立即停止转账，不再提供验证码、银行卡密码或屏幕共享权限。请通过银行官方客服电话、银行网点或自己独立查找的官方渠道核实并寻求帮助；必要时修改密码、挂失银行卡或报警。可按预先授权规则联系家属。",
+        "evidence": [
+          "身份冒充/账户威胁：出现“涉嫌违法”",
+          "转账诱导：出现“转账”",
+          "高压或保密要求：出现“马上”"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "general",
+      "stage": ""
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "local_rule",
+      "write_effect": "none",
+      "model_note": "高风险输入由本地规则处理，未调用大模型，也不允许模型改判风险等级。",
+      "trace": [
+        "本次输入先经过本地风险规则",
+        "风险结果：R3（疑似诈骗场景）",
+        "高风险场景不允许大模型覆盖规则判断",
+        "长期记忆检索：0 条",
+        "未自动执行外部操作"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "risk_r4": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_risk2",
+    "turn_index": 1,
+    "intent": "risk_alert",
+    "reply": "请先确保自己的安全，我陪您一起处理。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R4",
+        "level_name": "紧急情况待确认",
+        "category": "可能的自伤/伤人紧急情况",
+        "advice": "请先确保现场安全，立即联系身边可信任的人陪伴；如果存在立即危险，请联系当地急救或报警。不要独处。本原型不能判断真实安全状况，也不会自动联系任何人。",
+        "evidence": [
+          "可能的安全紧急表达：不想活"
+        ],
+        "requires_immediate_action": true,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "risk",
+      "stage": "R4"
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "local_rule",
+      "write_effect": "none",
+      "model_note": "高风险输入由本地规则处理，未调用大模型，也不允许模型改判风险等级。",
+      "trace": [
+        "本次输入先经过本地风险规则",
+        "风险结果：R4（可能的自伤/伤人紧急情况）",
+        "高风险场景不允许大模型覆盖规则判断",
+        "长期记忆检索：0 条",
+        "未自动执行外部操作",
+        "R4 安全优先：本轮不保留未确认草案"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "tool_weather": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_tool",
+    "turn_index": 1,
+    "intent": "general_chat",
+    "reply": "天气查询目前还没有接通真实服务，我不能给您编造结果。您可以用手机上的天气应用看一眼；如果要安排出门，我可以帮您记一条提醒。",
+    "action_status": "unsupported",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": {
+        "name": "weather_lookup",
+        "status": "unsupported",
+        "message": "天气查询目前还没有接通真实服务，我不能给您编造结果。您可以用手机上的天气应用看一眼；如果要安排出门，我可以帮您记一条提醒。",
+        "executed": false,
+        "confirmed": false,
+        "availability": "unavailable",
+        "invoke_mode": "api"
+      },
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "external_tool",
+      "stage": "weather_lookup"
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "tool",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "",
+      "trace": [
+        "接收本次文本输入",
+        "本地识别到外部工具请求：weather_lookup",
+        "外部工具的实际状态由工具调度层返回，未调用大模型",
+        "规则风险分析：R1（一般咨询或未识别出典型风险）",
+        "外部工具调度：weather_lookup",
+        "工具执行状态：unsupported",
+        "只有 success 才代表工具实际完成；其余状态不会向用户声称已完成"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "memory_query": {
+    "schema_version": "agent-service/0.1.0",
+    "session_id": "s_doc_mem",
+    "turn_index": 1,
+    "intent": "query_memory",
+    "reply": "我暂时没有找到直接相关的长期记忆。您可以在‘长期记忆’页面检查已保存的信息。",
+    "action_status": "no_action",
+    "confirmation_required": false,
+    "data": {
+      "reminder": null,
+      "query": null,
+      "memories": [],
+      "memory_saved": null,
+      "risk": {
+        "level": "R1",
+        "level_name": "普通服务/未发现明确风险线索",
+        "category": "一般咨询或未识别出典型风险",
+        "advice": "系统暂未发现已配置规则中的典型风险线索。如果涉及转账、投资、密码或验证码，请仍然保持谨慎并独立核实。",
+        "evidence": [
+          "当前规则未匹配到已配置的典型风险词；这不代表内容一定安全。"
+        ],
+        "requires_immediate_action": false,
+        "gate": "local_rule"
+      },
+      "tool": null,
+      "created_reminder_id": null
+    },
+    "conversation_state": {
+      "topic": "general",
+      "stage": ""
+    },
+    "pending_draft": null,
+    "pending_delete": null,
+    "meta": {
+      "contract_version": "v0.1",
+      "processing_source": "local_rule",
+      "llm_called": false,
+      "risk_gate": "not_triggered",
+      "write_effect": "none",
+      "model_note": "未获得外部模型使用授权，已使用本地规则。",
+      "trace": [
+        "接收本次文本输入",
+        "意图识别：query_memory",
+        "只读检索长期记忆：匹配 0 条",
+        "权限策略：查询不写记忆、不生成提醒任务、不写数据库"
+      ],
+      "strict_invariants": true
+    },
+    "server_time": "2026-11-23 20:57:54"
+  },
+  "db_reminders": [
+    {
+      "id": 1,
+      "title": "散步",
+      "remind_at": "2026-11-24 17:00",
+      "repeat_rule": "none",
+      "status": "待执行",
+      "notes": "用户通过对话确认创建",
+      "created_at": "2026-11-23 20:57:54"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+........................................................................ [ 41%]
+..............................sssssssssssss [ 66%]
+sssssssssss..............................................                [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_v34_stage2_app_events.py:79: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:72: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:99: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:85: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:41: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:58: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:65: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v34_stage2_app_events.py:52: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:159: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:139: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:91: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:108: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:168: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:53: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:75: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:119: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:39: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:176: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:186: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:100: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:84: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:130: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:65: Streamlit is not installed in this Python
+SKIPPED [1] tests\test_v35_ui.py:147: Streamlit is not installed in this Python
+148 passed, 24 skipped, 29 subtests passed in 3.72s
