@@ -1385,8 +1385,13 @@ def _detect_pending_draft_action(
 
     has_edit_cue = any(cue in raw for cue in _DRAFT_EDIT_CUES)
     if has_edit_cue:
-        new_time = _parse_time_from_chinese(raw)
-        new_date = _parse_date_from_text(raw)
+        # "晚一点/早一点" 里的"一点"不是 01:00。相对调整必须在去掉这些
+        # 相对词之后再解析显式时间，否则会把"晚一点"误读成凌晨一点。
+        relative_text = raw
+        for cue in ("晚一点", "早一点", "往后推", "往前挪"):
+            relative_text = relative_text.replace(cue, "")
+        new_time = _parse_time_from_chinese(relative_text)
+        new_date = _parse_date_from_text(relative_text)
         new_title = _extract_known_activity(raw)
         if "晚一点" in raw and not new_time:
             parsed = _valid_time(draft.get("reminder_time"))
